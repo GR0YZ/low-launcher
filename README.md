@@ -4,9 +4,9 @@
   <p><strong>Свои миры, моды и настройки для каждой сборки.</strong><br>
   Бесплатно и без рекламы. Для Windows 10 и 11 x64.</p>
 
-  <a href="https://github.com/Groyz-soft/low-launcher/releases/latest"><img src="assets/download.svg" width="266" alt="Скачать LOW Launcher для Windows" /></a>
+  <a href="https://github.com/GR0YZ/low-launcher/releases/latest"><img src="assets/download.svg" width="266" alt="Скачать LOW Launcher для Windows" /></a>
 
-  <p><a href="https://www.lowlauncher.ru/">Сайт</a>　·　<a href="https://github.com/Groyz-soft/low-launcher/releases">Что нового</a>　·　<a href="#первый-запуск">Установка</a>　·　<a href="#вопросы-и-ответы">Помощь</a></p>
+  <p><a href="https://www.lowlauncher.ru/">Сайт</a>　·　<a href="https://github.com/GR0YZ/low-launcher/releases">Что нового</a>　·　<a href="#первый-запуск">Установка</a>　·　<a href="#вопросы-и-ответы">Помощь</a></p>
 </div>
 
 ## Как выглядит лаунчер
@@ -31,7 +31,7 @@
 
 ## Первый запуск
 
-1. Открой [последний выпуск](https://github.com/Groyz-soft/low-launcher/releases/latest) и нажми **«Скачать для Windows x64»**. Для установки достаточно одного файла `.exe`.
+1. Открой [последний выпуск](https://github.com/GR0YZ/low-launcher/releases/latest) и нажми **«Скачать для Windows x64»**. Для установки достаточно одного файла `.exe`.
 2. Запусти установщик и выбери папку. Открой LOW Launcher и войди через Ely.by или укажи ник.
 3. Во вкладке **«Версии»** выбери Minecraft и загрузчик, задай имя сборки и нажми **«Создать сборку»**. Вернись на вкладку **«Играть»**.
 
@@ -45,14 +45,14 @@
 
 В версиях 2.0.1–2.1.1 ещё раз потребуется подтвердить обновление. В 1.8.1 дождись окончания загрузки, закрой лаунчер и снова открой его через ярлык. Потребуется заново войти в аккаунт. Сборки и миры останутся в папке игры.
 
-Если обновление не пришло, скачай [последний установщик](https://github.com/Groyz-soft/low-launcher/releases/latest).
+Если обновление не пришло, скачай [последний установщик](https://github.com/GR0YZ/low-launcher/releases/latest) и установи его поверх текущей версии.
 
 </details>
 
 <details>
 <summary><b>Можно ли войти через Microsoft?</b></summary>
 
-Вход через Microsoft пока ожидает одобрения Mojang. Для игры на серверах с проверкой лицензии нужна купленная Minecraft: Java Edition. По нику и через Ely.by можно играть в одиночном режиме и на серверах, которые поддерживают такой вход.
+Вход через Microsoft в LOW Launcher сейчас недоступен. Для игры на серверах с проверкой лицензии нужна купленная Minecraft: Java Edition. По нику и через Ely.by можно играть в одиночном режиме и на серверах, которые поддерживают такой вход.
 
 </details>
 
@@ -66,7 +66,7 @@
 <details>
 <summary><b>Почему Windows показывает предупреждение SmartScreen?</b></summary>
 
-Установщик пока без подписи издателя Windows. Скачивай его только из [официального релиза на GitHub](https://github.com/Groyz-soft/low-launcher/releases/latest). Для автообновлений у лаунчера есть отдельная проверка подписи.
+Установщик пока без подписи издателя Windows. Скачивай его только из [официального релиза на GitHub](https://github.com/GR0YZ/low-launcher/releases/latest). Для автообновлений у лаунчера есть отдельная проверка подписи.
 
 </details>
 
